@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+    background-color: #f3f4f6;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+/* 1. Переход */
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #2563eb;
+    margin: 20px auto;
+    transition: all 1s ease; /* можно менять на linear или steps(4) */
+}
+
+.box:hover {
+    transform: translateX(150px) rotate(45deg);
+    background-color: #f97316;
+}
+
+/* 2. Анимация + media query */
+.circle {
+    width: 80px;
+    height: 80px;
+    background-color: #10b981;
+    border-radius: 50%;
+    margin: 20px auto;
+    animation: moveCircle 3s infinite alternate;
+}
+
+@keyframes moveCircle {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(200px); }
+}
+
+@media (max-width: 600px) {
+    .circle {
+        animation-duration: 1.5s; /* ускоряем на маленьких экранах */
+    }
+}
+
+/* 3. Простая 2D/3D анимация */
+.cube {
+    width: 100px;
+    height: 100px;
+    background-color: #f43f5e;
+    margin: 50px auto;
+    line-height: 100px;
+    color: white;
+    font-weight: bold;
+    transform-style: preserve-3d;
+    animation: rotateCube 4s linear infinite;
+}
+
+@keyframes rotateCube {
+    0%   { transform: rotateY(0deg) rotateX(0deg); }
+    50%  { transform: rotateY(180deg) rotateX(180deg); }
+    100% { transform: rotateY(360deg) rotateX(360deg); }
+}

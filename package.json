@@ -1,0 +1,11 @@
+{
+  "name": "ismaylloo-english-school",
+  "version": "1.0.0",
+  "description": "Простой учебный сайт школы английского языка",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Просто открой index.html в браузере'"
+  },
+  "author": "Исмаил",
+  "license": "MIT"
+}
